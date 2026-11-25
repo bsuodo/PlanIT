@@ -10,10 +10,12 @@ om dingen in die lijst toe te voegen kun je zeggen 'planit new objective {naam v
 Natuurlijk komen er ook meer commands maar ik begin maar met de basis, als je meer wil weten gebruik 'planit help'.
 
 Ik maak dit ook om even mezelf te verfrissen ik heb een tijdje niet met javascript gewerkt.
+Ik wil ook een werkende product maken, die ik ook echt in het praktijk kan gebruiken.
 
 PlanIT is de naam die ik heb gekozen omdat je ermee planned maar ook voor IT, en samen maakt het dus plan it.
 
-Je moet nodejs hebben om dit uit te voeren ik ga het voorlopig niet compileren, en heeft geen windows ondersteuning.
+Je moet nodejs hebben om dit uit te voeren ik ga het voorlopig niet compileren, en heeft geen windows of mac 
+ondersteuning.
 
 Dit project valt onder de MIT licensie.
 
@@ -25,6 +27,6 @@ Mijn werk process is als volgt:
   3. Vervolgens test ik hem zelf. Pas als ik echt de basis heb, laat ik andere mijn spel testen.
 
 Hier onder staan mijn gegevens:
-  -tijdsduur: 11 november 2026 t/m 18 november 2026.
+  -tijdsduur: 25 november 2026 t/m 30 november 2026.
   -studentnaam: A. Boutakmanti
   -studentnr: 97137087
