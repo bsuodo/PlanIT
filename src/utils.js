@@ -6,14 +6,14 @@ const input = rl.createInterface({input: pc.stdin, output: pc.stdout});
 
 function FileExist(file)
 {
-    const array = fs.readdirSync('./');
-
     let result = false;
 
     function CurDirSearch(p_path)
     {
+        const array = fs.readdirSync(p_path);
+
         array.forEach(function (p_file, index, ar)
-        {{
+        {
             const cur_path = p_path + "/" + ar[index];
 
             if (result)
@@ -22,7 +22,6 @@ function FileExist(file)
             if (fs.statSync(cur_path).isDirectory())
             {
                 CurDirSearch(cur_path);
-                return;
             }
 
             if (ar[index] == file)
@@ -30,12 +29,12 @@ function FileExist(file)
                 result = true;
                 return;
             }
-        }})
-
-        return false;
+        })
     }
 
-    return CurDirSearch();
+    CurDirSearch('.');
+
+    return result;
 }
 
 export class CLI
@@ -68,8 +67,8 @@ export class CLI
             }
         } else
         {
-            if (!FileExist(`PlanIT/${this.Name}`))
-                fs.mkdirSync(`PlanIT/${this.Name}`);
+            if (!FileExist(this.Name))
+                fs.mkdirSync("PlanIT/" + this.Name);
             else
             {
                 let anwser = await input.question(`Are you sure you want to delete everything in ${this.Name}? (y/n) `);

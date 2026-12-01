@@ -13,7 +13,7 @@ En ik merk dat de syntax een combinatie is van c++ maar zonder grote namen en py
 Zal ik vaker met javascript werken? Ja, maar ik vindt het niet fijn dat je hele root dir vol gepropt wordt
 met bestanden waar ik nooit iets mee gaat doen.
 
-Recursive functions moet ik vaker gebruiken, want dat doe ik nooit, dat wilde ik 'masteren' maar is mij niet gelukt.
+Recursive functions moet ik vaker gebruiken, want dat doe ik nooit, dat wilde ik 'masteren' maar is mij niet gelukt,
 
 AI is net als al mijn andere project gebruikt voor bepaalde keywords of functies van een library,
 niets zwaars. Ik gebruikte alleen ChatGPT.
@@ -22,6 +22,11 @@ Ik ben ontevreden vooral met hoe ik m'n tijd heb besteed om het laatst moment, e
 omdat het javascript was.
 
 Trello is niet gebruikt, omdat de project relatief klein was.
+
+Wat ga ik de volgende keer beter doen, plannen, javascript beter leren kennen, dus simpelere dingen eerst doen
+en trello meer gaan gebruiken.
+
+Mijn programma kan tot nu toe alleen nieuwe mappen maken, niet veel maar tenminste wat.
 
 Mijn werk process is als volgt:
   1. Bij elke sprint begin ik met een plan dat staat ook op trello.
