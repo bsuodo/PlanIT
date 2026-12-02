@@ -19,15 +19,15 @@ function FileExist(file)
             if (result)
                 return;
 
-            if (fs.statSync(cur_path).isDirectory())
-            {
-                CurDirSearch(cur_path);
-            }
-
             if (ar[index] == file)
             {
                 result = true;
                 return;
+            }
+
+            if (fs.statSync(cur_path).isDirectory())
+            {
+                CurDirSearch(cur_path);
             }
         })
     }
