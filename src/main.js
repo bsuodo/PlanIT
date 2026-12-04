@@ -1,10 +1,9 @@
-import * as CLI from './utils.js';
+import * as ReadLine from "node:readline/promises"
+import * as FileSystem from "node:fs/promises"
+import * as Procces from "node:process"
 
-function main()
-{
-    let cli = new CLI.CLI;
+const FindNode = async (file) => { return (await FileSystem.readdir(".", { recursive: true })).some((element) => element == file ) }
 
-    cli.run();
-}
+const Console = ReadLine.createInterface({ input: process.stdin, output: process.stdout })
 
-main();
+Console.close();

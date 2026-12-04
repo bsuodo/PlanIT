@@ -1,0 +1,6 @@
+> Mappen maken
+    > Safety check
+    - Maken
+- Zoek bestand
+    - snellere algoritme
+x Console kleur
